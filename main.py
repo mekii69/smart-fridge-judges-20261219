@@ -19,6 +19,7 @@ def check(line):
     assert line.endswith(".") and line.count(".") == 1
     assert "2 AM" in line
     assert "Fourth" in line
+    assert len(line.split()) <= 24, len(line.split())
     assert line == line.strip() and "\n" not in line
     return line
 
